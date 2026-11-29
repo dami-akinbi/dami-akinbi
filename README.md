@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/damilolaakinbi/)
 [![Credly](https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/damilolaakinbi/badges/credly)
 
-**Cloud & DevOps Engineer** specializing in multi-cloud Infrastructure as Code (IaC), automated CI/CD delivery, and FinOps cost governance across **Microsoft Azure** and **Google Cloud Platform (GCP)**. I design, automate, and troubleshoot resilient cloud architectures, treating infrastructure as version-controlled, testable software.
+**Cloud & DevOps Engineer** specializing in multi-cloud Infrastructure as Code (IaC), automated CI/CD delivery, and FinOps cost governance across **Microsoft Azure** and **Google Cloud Platform (GCP)**. I design, automate, troubleshoot and build resilient cloud architectures translating into real business value.
 
 ---
 
