@@ -37,4 +37,5 @@
 ### Connect
 
 * **LinkedIn:** [linkedin.com/in/damilolaakinbi](https://www.linkedin.com/in/damilolaakinbi/)
+* **Email:** [akinbidamilola074@gmail.com](mailto:akinbidamilola074@gmail.com)
 * **Badges & Credentials:** [credly.com/users/damilolaakinbi](https://www.credly.com/users/damilolaakinbi/badges/credly)
